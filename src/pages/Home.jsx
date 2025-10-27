@@ -10,7 +10,7 @@ function Home() {
   const [filterClass, setFilterClass] = useState("");
 
   useEffect(() => {
-    fetch("http://localhost:8001/bots")
+    fetch("https://json-server-vercel-qjxw.vercel.app/")
       .then((res) => res.json())
       .then(setBots)
       .catch(console.error);
